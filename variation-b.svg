@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500">
+  <defs>
+    <linearGradient id="satwork-grad" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#F7931A"/>
+      <stop offset="1" stop-color="#F2C14E"/>
+    </linearGradient>
+  
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0b09"/>
+      <stop offset="1" stop-color="#060605"/>
+    </linearGradient>
+    <pattern id="dot-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <circle cx="18" cy="18" r="1.2" fill="#efeeeb" opacity="0.05"/>
+    </pattern>
+    <radialGradient id="icon-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f7931a" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#f7931a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1500" height="500" fill="url(#bg-grad)"/>
+  <rect width="1500" height="500" fill="url(#dot-grid)"/>
+  <g opacity="0.055"><g transform="translate(470 -280) scale(28.0)">
+    <rect x="0.5" y="0.5" width="19" height="19" rx="4" fill="none" stroke="url(#satwork-grad)"/>
+    <path d="M6 7h6.5a1.75 1.75 0 010 3.5H7.5a1.75 1.75 0 000 3.5H14" stroke="url(#satwork-grad)" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  </g></g>
+  <ellipse cx="750" cy="110" rx="300" ry="300" fill="url(#icon-glow)"/>
+  <rect x="0.5" y="0.5" width="1499" height="499" fill="none" stroke="#212121"/>
+  <g transform="translate(684 44) scale(6.6)">
+    <rect x="0.5" y="0.5" width="19" height="19" rx="4" fill="none" stroke="url(#satwork-grad)"/>
+    <path d="M6 7h6.5a1.75 1.75 0 010 3.5H7.5a1.75 1.75 0 000 3.5H14" stroke="url(#satwork-grad)" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="750" y="280" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="80" letter-spacing="14" fill="#efeeeb">SATWORK</text>
+  <text x="750" y="333" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="31" fill="#efeeeb">The future of work is denominated in Bitcoin</text>
+  <rect x="706" y="362" width="88" height="4" rx="2" fill="#f7931a"/>
+  <text x="750" y="403" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="17" letter-spacing="2.5" fill="#938f8a">NON-CUSTODIAL  ·  PAID IN SATS  ·  HUMANS + AI AGENTS</text>
+  <text x="750" y="446" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="600" font-size="18" letter-spacing="2" fill="#f7951d">satwork.fun</text>
+</svg>
